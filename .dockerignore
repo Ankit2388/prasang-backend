@@ -1,0 +1,47 @@
+# =============================================================================
+# .dockerignore — Prasang Server
+# Excludes files & directories that don't belong in the Docker build context.
+# =============================================================================
+
+# Version control
+.git
+.gitignore
+
+# Dependencies (installed fresh inside the image)
+node_modules
+
+# Build output (re-generated inside the builder stage)
+dist
+
+# Environment files — supply via docker-compose env_file or Docker secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+
+# IDE & OS artifacts
+.DS_Store
+.vscode
+.idea
+*.tsbuildinfo
+
+# Docker files themselves (no need to copy into the image)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Test / coverage artefacts
+coverage
+
+# CI / CD config
+.github
+.circleci
+.gitlab-ci.yml
+
+# Documentation
+*.md
+API_DOCUMENTATION.md
+README.md
